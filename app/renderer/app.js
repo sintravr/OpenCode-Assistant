@@ -394,6 +394,7 @@ function bindUI() {
   $('setScreen').addEventListener('change', async (e) => { S = await window.api.setSettings({ screenEnabled: e.target.checked }); syncControls(); });
   $('setWake').addEventListener('change', async (e) => { S = await window.api.setSettings({ wakeEnabled: e.target.checked }); syncControls(); renderStatus(); });
   $('testVoiceBtn').addEventListener('click', () => window.api.testVoice());
+  ['bmcLink', 'bmcTop'].forEach((id) => { const el = $(id); if (el) el.addEventListener('click', (e) => { e.preventDefault(); try { window.open('https://buymeacoffee.com/sintravr', '_blank'); } catch (err) {} }); });
   $('newChatBtn').addEventListener('click', async () => { closeSettings(); await window.api.refreshLive(); });
 
   // microphone & screen-sharing settings
