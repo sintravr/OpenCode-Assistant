@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';" />
+  <title>OpenCode-Assistant overlay</title>
+  <link rel="stylesheet" href="overlay.css" />
+</head>
+<body>
+  <div id="pill" class="pill idle">
+    <button id="orbBtn" class="orb-wrap" title="Tap to start / end the live conversation" aria-label="Toggle conversation">
+      <span class="orb">
+        <span class="blob b1"></span>
+        <span class="blob b2"></span>
+      </span>
+    </button>
+    <div class="mid">
+      <div class="label-row">
+        <span id="label">Madara</span>
+        <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
+      <div class="sub" id="sub">Say "Madara"</div>
+    </div>
+    <div class="quick">
+      <button id="ovMute" class="qbtn off" title="Mute / unmute microphone" aria-label="Mute">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 10.5a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17" x2="12" y2="21"/><line x1="8.5" y1="21" x2="15.5" y2="21"/></svg>
+      </button>
+      <button id="ovScreen" class="qbtn off" title="Live screen share on/off" aria-label="Screen share">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2.2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </button>
+    </div>
+    <button id="stopBtn" class="stop hidden" title="Stop talking / end conversation" aria-label="Stop">
+      <svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.6" fill="currentColor"/></svg>
+    </button>
+    <button id="ovClose" class="ov-close" title="Close the floating pill (re-enable with the pill button in the app)" aria-label="Close floating pill">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+    </button>
+  </div>
+  <script src="overlay.js"></script>
+</body>
+</html>
