@@ -1,0 +1,18 @@
+{
+  "name": "opencode-assistant",
+  "productName": "OpenCode-Assistant",
+  "version": "1.0.0",
+  "description": "OpenCode-Assistant - voice + screen assistant that live-projects your OpenCode chat",
+  "main": "main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.8.2"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.2",
+    "marked": "^18.4.4"
+  }
+}
