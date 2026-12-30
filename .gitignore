@@ -1,0 +1,17 @@
+# dependencies / environments
+node_modules/
+.venv/
+.venv-rvc/
+.uv-cache/
+__pycache__/
+*.pyc
+
+# AI models (public official releases, downloaded by the installer; too big for git)
+app/models/*.onnx
+app/models/*.bin
+app/models/*.pt
+
+# runtime / private data (never commit)
+*.log
+settings.json
+.env
